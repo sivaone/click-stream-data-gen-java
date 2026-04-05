@@ -1,0 +1,1 @@
+# Sample Azure Function project to generate click steam events to azure event hub
